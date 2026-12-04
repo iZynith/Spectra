@@ -24,28 +24,28 @@
     {
       "tag": "Update",
       "title": "Prismfall 1.4.4 ALPHA: the true forms, rebuilt",
-      "body": "The Unchained bosses in Prismfall \u00b7 Test are rebuilt from the ground up: new bodies, new attacks, new second phases. The Hive Empress is a vast wasp sovereign, the Mirror Colossus reflects you back at yourself, and the Rift Titan\u2019s eye is split by the Rift. Spawn any of them in the Concept Lab.",
+      "body": "The Unchained bosses in Prismfall · Test are rebuilt from the ground up: new bodies, new attacks, new second phases. The Hive Empress is a vast wasp sovereign, the Mirror Colossus reflects you back at yourself, and the Rift Titan’s eye is split by the Rift. Spawn any of them in the Concept Lab.",
       "date": "2026-11-22",
       "game": "prismfall"
     },
     {
       "tag": "Update",
       "title": "Prismfall 1.4.3 ALPHA: bigger chapters, and something unreleased",
-      "body": "Every story chapter now runs four or five objectives across a bigger, more detailed map: escort the evacuation bus through Landfall, carry seed cores out of the Cold Vault, smash the Hive Empress\u2019s printing vats, hunt a fleeing Prime Splinter. Data logs hide the rest of the story. And if you type a certain word on the main menu, the Chronicle I bosses come back unchained.",
+      "body": "Every story chapter now runs four or five objectives across a bigger, more detailed map: escort the evacuation bus through Landfall, carry seed cores out of the Cold Vault, smash the Hive Empress’s printing vats, hunt a fleeing Prime Splinter. Data logs hide the rest of the story. And if you type a certain word on the main menu, the Chronicle I bosses come back unchained.",
       "date": "2026-11-22",
       "game": "prismfall"
     },
     {
       "tag": "Coming soon",
       "title": "LUMEN is coming",
-      "body": "A scrap-built ship, a storm-torn sky, and every pirate part yours to bolt on. Our next game is a salvage run through a sky archipelago in the observatory\u2019s brass and ink. It is not out yet: press Notify me on its page and we will email you once, the day it releases.",
+      "body": "A scrap-built ship, a storm-torn sky, and every pirate part yours to bolt on. Our next game is a salvage run through a sky archipelago in the observatory’s brass and ink. It is not out yet: press Notify me on its page and we will email you once, the day it releases.",
       "date": "2026-11-22",
       "game": "lumen"
     },
     {
       "tag": "Update",
       "title": "Prismfall 1.4.2 ALPHA: a story you play through",
-      "body": "Every story chapter now has its own place and its own objectives, from defending the colony relay to hacking the Hive Empress\u2019s printer, with lore told as you play and bosses that come through gates. Three interludes fill the gap between Chronicle I and II, the Rainbow is the strongest and hardest secret class, and the Conduit and Scorcher have new abilities.",
+      "body": "Every story chapter now has its own place and its own objectives, from defending the colony relay to hacking the Hive Empress’s printer, with lore told as you play and bosses that come through gates. Three interludes fill the gap between Chronicle I and II, the Rainbow is the strongest and hardest secret class, and the Conduit and Scorcher have new abilities.",
       "date": "2026-11-15",
       "game": "prismfall"
     },
@@ -364,7 +364,7 @@
         },
         {
           "id": "clear-nightmare",
-          "name": "Nightmare\u2019s End",
+          "name": "Nightmare’s End",
           "desc": "Defeat the Rift Titan on Nightmare (Normal, Waves or Boss Rush).",
           "tier": "platinum"
         },
@@ -807,7 +807,7 @@
           "notes": [
             "Spectra Workshop support: subscribe to mods and resource packs from the game page in Spectra Launcher",
             "Resource packs recolour the neon, swap sounds and restyle the menus (achievements and online play stay on)",
-            "Data mods change upgrades, hostiles, bosses and difficulties; code mods run their own code with the game\u2019s events",
+            "Data mods change upgrades, hostiles, bosses and difficulties; code mods run their own code with the game’s events",
             "While a data or code mod is on, achievements and online play are off, and the menu shows MODDED"
           ]
         },
@@ -820,14 +820,14 @@
             "Long haul: survive 20 and 30 minutes, level 30, 1,000 kills or 100,000 score in a run, 10,000 and 50,000 kills in total, 25 and 100 runs",
             "Story, online and shop: chapters, both chronicles, the interludes, online matches, Versus wins, prisms earned, shop purchases, evolved and secret classes, Levels mode",
             "Four new secret achievements to find",
-            "Fixed: the difficulty clears (Rift Tourist to Nightmare\u2019s End) no longer unlock for finishing a story chapter or a level, only for defeating the Rift Titan"
+            "Fixed: the difficulty clears (Rift Tourist to Nightmare’s End) no longer unlock for finishing a story chapter or a level, only for defeating the Rift Titan"
           ]
         },
         {
           "version": "1.1.4",
           "date": "2026-11-22",
           "notes": [
-            "ALPHA (Prismfall \u00b7 Test): the six Unchained true forms are rebuilt as bosses of their own, each with a new body, its own movement, four original attacks and a second phase",
+            "ALPHA (Prismfall · Test): the six Unchained true forms are rebuilt as bosses of their own, each with a new body, its own movement, four original attacks and a second phase",
             "The Hollow Light, Empress of the Endless Brood (a vast wasp sovereign), the Starfall, the Spiral of All Paths, the Hall of Glass (a mirror monolith that reflects you) and the Architect's Hand (its eye split by the Rift)",
             "Concept Lab: spawn any of the six true forms from the Creative menu"
           ]
@@ -840,7 +840,7 @@
             "Bigger story maps with room to explore, and beacons you can light in any order",
             "Hidden data logs in every chapter and interlude: pieces of the story, 25 prisms each, kept in the Codex",
             "Detailed scenery for every chapter: station wrecks, hive pods, colony domes, the vault door, warship hulks and more",
-            "Prismfall \u00b7 Test: type 'unreleased' on the main menu for a True Form Rush (the Chronicle I bosses Unchained) and a Concept Lab"
+            "Prismfall · Test: type 'unreleased' on the main menu for a True Form Rush (the Chronicle I bosses Unchained) and a Concept Lab"
           ]
         },
         {
@@ -1011,7 +1011,7 @@
           "notes": [
             "Creative in co-op: everyone gets the menu, as long as everyone in the room has Creative unlocked",
             "Classes: Striker (bolts), Lancer (laser beam), Artillery (exploding shells), Engineer (seeker darts) and Vanguard (scattergun), each with its own stats",
-            "Your class's upgrades come up 3\u00d7 as often; off-class upgrades stop at 2\u20133 picks",
+            "Your class's upgrades come up 3× as often; off-class upgrades stop at 2–3 picks",
             "Creative menu: search, sort and filter upgrades, hover to see the card, and switch level-up upgrades off",
             "Hulls and colours are now bought with prisms in the Icon Kit (anything you'd already unlocked stays yours)",
             "Lancer beams fixed: each Split beam now stops on its own target instead of all of them being cut short",
@@ -1374,7 +1374,7 @@
         },
         {
           "id": "leviathan",
-          "name": "Leviathan\u2019s Bane",
+          "name": "Leviathan’s Bane",
           "desc": "Bring down the leviathan.",
           "tier": "gold"
         },
@@ -1410,7 +1410,7 @@
         },
         {
           "id": "kills-250",
-          "name": "Pirate\u2019s Bane",
+          "name": "Pirate’s Bane",
           "desc": "Sink 250 sky-pirate skiffs.",
           "tier": "gold"
         },
@@ -1453,7 +1453,7 @@
         {
           "id": "completionist",
           "name": "Observatory Complete",
-          "desc": "Unlock every achievement that isn\u2019t secret.",
+          "desc": "Unlock every achievement that isn’t secret.",
           "tier": "platinum"
         },
         {
@@ -1548,7 +1548,7 @@
           "date": "2026-11-24",
           "notes": [
             "Spectra Workshop support: subscribe to mods and resource packs from the game page in Spectra Launcher",
-            "Resource packs recolour your ship and the menus; data mods change part stats; code mods run their own code with the voyage\u2019s events",
+            "Resource packs recolour your ship and the menus; data mods change part stats; code mods run their own code with the voyage’s events",
             "While a data or code mod is on, achievements are off and the title screen says MODDED"
           ]
         },
