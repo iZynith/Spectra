@@ -120,8 +120,8 @@
       "tagline": "One hull. Endless light. Survive the rift.",
       "description": "A neon arena survival shooter. Steer your hull, aim your prism cannon and fire by hand while you dash and harvest light shards to level up. Stay inside the red border of the rift, survive escalating swarms, and break the Prism Wraith when it breaches.",
       "status": "available",
-      "version": "1.5.1",
-      "build": 40,
+      "version": "1.4",
+      "build": 41,
       "released": "2026-11-06",
       "genres": [
         "Arcade",
@@ -132,10 +132,10 @@
         "Android"
       ],
       "featured": true,
-      "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.5.1.zip",
+      "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.zip",
       "exe": "Prismfall.exe",
       "mods": true,
-      "sizeBytes": 1248745,
+      "sizeBytes": 1253844,
       "cover": "https://izynith.github.io/Spectra/assets/games/prismfall-cover.png",
       "banner": "https://izynith.github.io/Spectra/assets/games/prismfall-banner.png?v=2",
       "screenshots": [
@@ -699,7 +699,20 @@
       ],
       "patchNotes": [
         {
-          "version": "1.5.1",
+          "version": "1.4",
+          "date": "2026-12-04",
+          "notes": [
+            "PvP overhaul (Versus and Infection): every weapon, upgrade, ability, Evolved ability and Ascended ultimate now works on other players: homing, chain lightning, blasts, beams, rails, melee, clouds, black holes and statuses",
+            "PvP lobby options: everyone starts at level 10 (1 to 30) with a break to pick those upgrades, and players deal 50% damage to each other (25% to 150%)",
+            "PvP class lock: you can only pick classes every player in the room has",
+            "Rerolls in every mode: one free reroll per match, then up to three more per hand for 25, 50 and 100 prisms (R)",
+            "Save upgrades for later: put a hand aside (Y) and pick it whenever you like",
+            "Multiplayer kill credit goes to whoever did the most damage, not the last hit",
+            "The changelog is renumbered (this is version 1.4)"
+          ]
+        },
+        {
+          "version": "1.3.1",
           "date": "2026-11-26",
           "notes": [
             "Add your own content without touching the code: upgrades (one file each, with simple stats), classes and achievements in the data folder. See data/README.md",
@@ -707,7 +720,7 @@
           ]
         },
         {
-          "version": "1.5.0",
+          "version": "1.3",
           "date": "2026-11-26",
           "notes": [
             "New mode: Arcade. Prismfall as a bullet hell: twelve stages of Prism Emitters, shot curtains and bosses, with its own soundtrack. Your hitbox is the white core, and grazing shots scores",
@@ -725,7 +738,7 @@
           ]
         },
         {
-          "version": "1.4.7",
+          "version": "1.2.1",
           "date": "2026-11-24",
           "notes": [
             "Achievements now belong to your Spectra account: each account on a PC has its own achievements and lifetime counts",
@@ -733,7 +746,7 @@
           ]
         },
         {
-          "version": "1.4.6",
+          "version": "1.2",
           "date": "2026-11-24",
           "notes": [
             "Spectra Workshop support: subscribe to mods and resource packs from the game page in Spectra Launcher",
@@ -743,7 +756,7 @@
           ]
         },
         {
-          "version": "1.4.5",
+          "version": "1.1.5",
           "date": "2026-11-23",
           "notes": [
             "54 new achievements, from 34 to 88: one for every boss beyond the Rift Titan, Elemental Pantheon and Boss Hunter",
@@ -755,7 +768,7 @@
           ]
         },
         {
-          "version": "1.4.4",
+          "version": "1.1.4",
           "date": "2026-11-22",
           "notes": [
             "ALPHA (Prismfall · Test): the six Unchained true forms are rebuilt as bosses of their own, each with a new body, its own movement, four original attacks and a second phase",
@@ -764,7 +777,7 @@
           ]
         },
         {
-          "version": "1.4.3",
+          "version": "1.1.3",
           "date": "2026-11-22",
           "notes": [
             "ALPHA: story chapters now have 4-5 objectives each, tied to their story, with four new kinds: escort a convoy, carry cargo, destroy targets, and hunt an elite that runs",
@@ -775,14 +788,14 @@
           ]
         },
         {
-          "version": "1.4.21",
+          "version": "1.1.2.1",
           "date": "2026-11-15",
           "notes": [
             "The Library of Light (the Spiral Oracle's chapter) is now a real library: radial bookcases with ladders, reading tables and lamps, marble columns, globes, a carpet and glyph ring round the Halo well, chandeliers, window light and floating tomes"
           ]
         },
         {
-          "version": "1.4.2",
+          "version": "1.1.2",
           "date": "2026-11-15",
           "notes": [
             "ALPHA: story chapters are now runs of objectives with their own lines of lore: defend a point, hack a terminal, light beacons, recover shards, close rift breaches, and staged boss entrances through gates",
@@ -795,7 +808,7 @@
           ]
         },
         {
-          "version": "1.4.11",
+          "version": "1.1.1.2",
           "date": "2026-11-15",
           "notes": [
             "ALPHA patch: Reaper swings go side to side only (no more overhead chop or uppercut)",
@@ -805,7 +818,7 @@
           ]
         },
         {
-          "version": "1.4.1",
+          "version": "1.1.1",
           "date": "2026-11-15",
           "notes": [
             "ALPHA patch: Reaper melee hits harder and reaches further",
@@ -816,7 +829,7 @@
           ]
         },
         {
-          "version": "1.4.0",
+          "version": "1.1",
           "date": "2026-11-15",
           "notes": [
             "ALPHA: Chronicles I and II are longer and tell their story as you play (Relay Command, the shard and the Null Empress speak), with a colour for every chapter",
@@ -832,7 +845,7 @@
           ]
         },
         {
-          "version": "1.3.3",
+          "version": "1.0.9",
           "date": "2026-11-15",
           "notes": [
             "The Blightcaller (plague spores) replaces the Railgunner, which becomes a secret class; more secret classes: the Reaper (with its Prism Reaper form) and Rainbow, the rarest",
@@ -848,7 +861,7 @@
           ]
         },
         {
-          "version": "1.3.2",
+          "version": "1.0.8",
           "date": "2026-11-15",
           "notes": [
             "Overheat: the Scorcher and Conduit fire for 5 seconds, then weaker shots; let go and they lock for 3.5s while they cool",
@@ -862,7 +875,7 @@
           ]
         },
         {
-          "version": "1.3.1",
+          "version": "1.0.7",
           "date": "2026-11-15",
           "notes": [
             "Railgunner: plague rails that poison everything they pierce and leave toxic trails; poisoned hostiles spread it when they die (Pandemic replaces Piercer)",
@@ -877,20 +890,9 @@
           ]
         },
         {
-          "version": "1.3.0",
+          "version": "1.0.6",
           "date": "2026-11-14",
           "notes": [
-            "The elemental bosses reworked, each with its own design, movement, attack patterns, shot looks and sounds",
-            "Glacial Wyrm: a 16-part ice worm that coils, burrows and bursts out beneath you",
-            "Magma Leviathan: a serpent that swims in magma pools and leaps out where you were",
-            "Iron Sovereign: gauntlets on magnetic joints that punch, slam, clap and grab (dash to break free)",
-            "Storm Seraph rods and arcs, Blight Mother pods and lashes, the Tempest Eye's turning weather fronts, the Tectonic Behemoth's plates and stone pillars, and a new look for the Null Empress",
-            "Story: each chronicle has its own hostiles, level and upgrade limits; you start with the Striker and unlock classes chapter by chapter (Story only)",
-            "Boss lists, the Chronicle and the chapter pickers are split under chronicle headers",
-            "Fixed: the stat menu stayed on screen after leaving a run",
-            "Story mode (alpha): 17 chapters across both rift breaches with briefings, objectives and endings, solo or online with up to 10 players",
-            "Rift Breach II: eight elemental bosses (one per element), unlocked by beating Breach I on Insane",
-            "Two new elements, Wind and Void, with new hostiles and upgrades",
             "Five new classes: Glaive, Conduit, Scorcher, Gravitar and Railgunner, each with its own shot and ability",
             "The Rift Titan reworked: a new model, floating boss fragments, every class's weapon, minor breaches (Evolved) and boss remakes you can stop (Ascended)",
             "The final boss is Evolved on Hard and Ascended on Insane",
@@ -904,17 +906,26 @@
           ]
         },
         {
-          "version": "1.2.0",
+          "version": "1.0.5",
           "date": "2026-11-14",
           "notes": [
-            "Lancer: with Seeker Lens the beam now bends toward hostiles instead of staying straight",
-            "Faster game: hostiles and shots use a collision grid, and the HUD only updates what changed",
-            "Elements: hits can leave hostiles (and you) Burning, Chilled, Shocked, Muddy, Rusted or Poisoned, shown on the ship",
-            "15 elemental upgrades (fire, frost, lightning, earth, metal, poison) and 8 basic upgrades for any class",
-            "5 elemental hostiles: Pyre, Volt Coil, Mud Golem, Ferrite Knight and Spore Pod",
-            "2 new bosses after the Rift Titan: the Storm Seraph and the Magma Leviathan",
-            "Insane: every boss learns an extra move; Nightmare: two, plus elite hostiles with an extra trait",
-            "Boss Rush reworked: more bosses, boss duos, and faster, tougher, smarter bosses on each difficulty",
+            "The elemental bosses reworked, each with its own design, movement, attack patterns, shot looks and sounds",
+            "Glacial Wyrm: a 16-part ice worm that coils, burrows and bursts out beneath you",
+            "Magma Leviathan: a serpent that swims in magma pools and leaps out where you were",
+            "Iron Sovereign: gauntlets on magnetic joints that punch, slam, clap and grab (dash to break free)",
+            "Storm Seraph rods and arcs, Blight Mother pods and lashes, the Tempest Eye's turning weather fronts, the Tectonic Behemoth's plates and stone pillars, and a new look for the Null Empress",
+            "Story: each chronicle has its own hostiles, level and upgrade limits; you start with the Striker and unlock classes chapter by chapter (Story only)",
+            "Boss lists, the Chronicle and the chapter pickers are split under chronicle headers",
+            "Fixed: the stat menu stayed on screen after leaving a run",
+            "Story mode (alpha): 17 chapters across both rift breaches with briefings, objectives and endings, solo or online with up to 10 players",
+            "Rift Breach II: eight elemental bosses (one per element), unlocked by beating Breach I on Insane",
+            "Two new elements, Wind and Void, with new hostiles and upgrades"
+          ]
+        },
+        {
+          "version": "1.0.4",
+          "date": "2026-11-14",
+          "notes": [
             "Prism Shop (also in the multiplayer lobby): trails, accessories, extra upgrades, evolutions, Creative tools and icon slots",
             "Prisms from every run and match: kills and time survived now pay too",
             "Codex: the story of the Rift, every hostile and boss you've met, and the elements",
@@ -925,7 +936,37 @@
           ]
         },
         {
-          "version": "1.1.0",
+          "version": "1.0.3",
+          "date": "2026-11-14",
+          "notes": [
+            "Lancer: with Seeker Lens the beam now bends toward hostiles instead of staying straight",
+            "Faster game: hostiles and shots use a collision grid, and the HUD only updates what changed",
+            "Elements: hits can leave hostiles (and you) Burning, Chilled, Shocked, Muddy, Rusted or Poisoned, shown on the ship",
+            "15 elemental upgrades (fire, frost, lightning, earth, metal, poison) and 8 basic upgrades for any class",
+            "5 elemental hostiles: Pyre, Volt Coil, Mud Golem, Ferrite Knight and Spore Pod",
+            "2 new bosses after the Rift Titan: the Storm Seraph and the Magma Leviathan",
+            "Insane: every boss learns an extra move; Nightmare: two, plus elite hostiles with an extra trait",
+            "Boss Rush reworked: more bosses, boss duos, and faster, tougher, smarter bosses on each difficulty"
+          ]
+        },
+        {
+          "version": "1.0.2",
+          "date": "2026-11-14",
+          "notes": [
+            "Creative in co-op: everyone gets the menu, as long as everyone in the room has Creative unlocked",
+            "Classes: Striker (bolts), Lancer (laser beam), Artillery (exploding shells), Engineer (seeker darts) and Vanguard (scattergun), each with its own stats",
+            "Your class's upgrades come up 3× as often; off-class upgrades stop at 2–3 picks",
+            "Creative menu: search, sort and filter upgrades, hover to see the card, and switch level-up upgrades off",
+            "Hulls and colours are now bought with prisms in the Icon Kit (anything you'd already unlocked stays yours)",
+            "Lancer beams fixed: each Split beam now stops on its own target instead of all of them being cut short",
+            "Lancer: Piercing Light lets the beam pass through walls, Ricochet makes it bounce off walls; you can't have both",
+            "Class abilities on E: Overdrive, Prism Lance, Bombard, Turret and Bulwark, with a cooldown bar (and a touch button)",
+            "Class-only upgrades: 11 new cards, two or three for each class",
+            "More obstacles: L-walls, cross barricades, pillars, crystal clusters and breakable crates that drop shards"
+          ]
+        },
+        {
+          "version": "1.0.1",
           "date": "2026-11-14",
           "notes": [
             "Game modes: Normal (beat the Rift Titan to win), Endless, Boss Rush and Creative; in co-op also Waves (30 waves) and Endless Waves",
@@ -937,17 +978,7 @@
             "Arrows to off-screen teammates and bosses, switch who you spectate while down, and 5 seconds to get back from the void",
             "5 new achievements, one for beating the Rift Titan on each difficulty, plus trophy tiers in Spectra Launcher",
             "Wardens nerfed a lot: half the hull, a weaker and narrower shield, and they turn slowly",
-            "Creative menu fixed (its buttons didn't respond to clicks) and it no longer pauses the game",
-            "Creative in co-op: everyone gets the menu, as long as everyone in the room has Creative unlocked",
-            "Classes: Striker (bolts), Lancer (laser beam), Artillery (exploding shells), Engineer (seeker darts) and Vanguard (scattergun), each with its own stats",
-            "Your class's upgrades come up 3× as often; off-class upgrades stop at 2–3 picks",
-            "Creative menu: search, sort and filter upgrades, hover to see the card, and switch level-up upgrades off",
-            "Hulls and colours are now bought with prisms in the Icon Kit (anything you'd already unlocked stays yours)",
-            "Lancer beams fixed: each Split beam now stops on its own target instead of all of them being cut short",
-            "Lancer: Piercing Light lets the beam pass through walls, Ricochet makes it bounce off walls; you can't have both",
-            "Class abilities on E: Overdrive, Prism Lance, Bombard, Turret and Bulwark, with a cooldown bar (and a touch button)",
-            "Class-only upgrades: 11 new cards, two or three for each class",
-            "More obstacles: L-walls, cross barricades, pillars, crystal clusters and breakable crates that drop shards"
+            "Creative menu fixed (its buttons didn't respond to clicks) and it no longer pauses the game"
           ]
         },
         {
@@ -989,8 +1020,8 @@
         }
       ],
       "android": {
-        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.5.1.zip",
-        "sizeBytes": 983611
+        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.zip",
+        "sizeBytes": 988200
       },
       "requirements": {
         "os": "Windows 10 or 11 (64-bit), or Android 7+ through Spectra for Android",
