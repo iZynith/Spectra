@@ -11,7 +11,7 @@
 window.SPECTRA_SITE = {
   catalogUrl: 'catalog.json',
   downloadUrl: 'https://github.com/iZynith/Spectra/releases/download/Launcher/SpectraLauncherSetup.exe',
-  launcherVersion: '1.0.2',
+  launcherVersion: '1.0.3',
   launcherSize: '79 MB',
   // Spectra IDE (the #/games/ide page). While ideDownloadUrl is empty, its button shows "Coming soon".
   ideDownloadUrl: 'https://github.com/iZynith/Spectra/releases/download/IDE/SpectraIDE-Setup.exe',
