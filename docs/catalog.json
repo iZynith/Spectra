@@ -699,6 +699,16 @@
       ],
       "patchNotes": [
         {
+          "version": "1.4.1 preview 6",
+          "date": "2026-12-04",
+          "notes": [
+            "The class picker always opens on the first page",
+            "The second page of classes deals in as fast as the first",
+            "The class pages never scroll or jump while the cards animate in",
+            "Long class descriptions scroll inside their card"
+          ]
+        },
+        {
           "version": "1.4.1 preview 5",
           "date": "2026-12-04",
           "notes": [
@@ -1080,14 +1090,14 @@
       "trailer": "https://izynith.github.io/Spectra/assets/games/prismfall-trailer.webm",
       "trailerPoster": "https://izynith.github.io/Spectra/assets/games/prismfall-shot-2.webp",
       "beta": {
-        "version": "1.4.1 preview 5",
-        "build": 46,
-        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.1-preview-5.zip",
+        "version": "1.4.1 preview 6",
+        "build": 47,
+        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.1-preview-6.zip",
         "android": {
-          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.1-preview-5.zip",
-          "sizeBytes": 1001630
+          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.1-preview-6.zip",
+          "sizeBytes": 1001717
         },
-        "sizeBytes": 1268746
+        "sizeBytes": 1268933
       }
     },
     {
