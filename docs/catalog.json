@@ -699,6 +699,19 @@
       ],
       "patchNotes": [
         {
+          "version": "1.4.2 preview 1",
+          "date": "2026-12-04",
+          "notes": [
+            "Every Evolved (G) and Ascended (T) ability reworked: new designs, numbers and visuals for all fifteen classes",
+            "Engineer builds stronger but fair: hull scales with yours, self-mending, heavy turret darts, better mortar, cryo and pylon",
+            "Storm Front nerfed: fewer hostiles (fewer still on Insane and Nightmare), and Spark Wisps mark their zap before it lands",
+            "Evolved and Ascended bosses now look their tier",
+            "Unchained overhaul (Unreleased): new attacks and a third phase, UNBOUND, with a finale",
+            "Chronicle Concepts (Unreleased): six new bosses for the chronicles to come - the Metronome, the Exponent, the Still Hour, the Tesseract, the Twenty-Faced and the Mobius",
+            "Shop: Bundles tab, free daily gift, five daily deals, Hide Owned, and new trails, accessories and kill effects"
+          ]
+        },
+        {
           "version": "1.4.1",
           "date": "2026-12-04",
           "notes": [
@@ -1095,7 +1108,17 @@
         "online": "Only for multiplayer"
       },
       "trailer": "https://izynith.github.io/Spectra/assets/games/prismfall-trailer.webm",
-      "trailerPoster": "https://izynith.github.io/Spectra/assets/games/prismfall-shot-2.webp"
+      "trailerPoster": "https://izynith.github.io/Spectra/assets/games/prismfall-shot-2.webp",
+      "beta": {
+        "version": "1.4.2 preview 1",
+        "build": 49,
+        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.2-preview-1.zip",
+        "android": {
+          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.2-preview-1.zip",
+          "sizeBytes": 1024280
+        },
+        "sizeBytes": 1292662
+      }
     },
     {
       "id": "lumen",
