@@ -120,8 +120,8 @@
       "tagline": "One hull. Endless light. Survive the rift.",
       "description": "A neon arena survival shooter. Steer your hull, aim your prism cannon and fire by hand while you dash and harvest light shards to level up. Stay inside the red border of the rift, survive escalating swarms, and break the Prism Wraith when it breaches.",
       "status": "available",
-      "version": "1.4.1 patch 3",
-      "build": 45,
+      "version": "1.4",
+      "build": 41,
       "released": "2026-11-06",
       "genres": [
         "Arcade",
@@ -132,10 +132,10 @@
         "Android"
       ],
       "featured": true,
-      "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.1-patch-3.zip",
+      "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.zip",
       "exe": "Prismfall.exe",
       "mods": true,
-      "sizeBytes": 1266974,
+      "sizeBytes": 1253844,
       "cover": "https://izynith.github.io/Spectra/assets/games/prismfall-cover.png",
       "banner": "https://izynith.github.io/Spectra/assets/games/prismfall-banner.png?v=2",
       "screenshots": [
@@ -699,17 +699,26 @@
       ],
       "patchNotes": [
         {
-          "version": "1.4.1 patch 3",
+          "version": "1.4.1 preview 5",
+          "date": "2026-12-04",
+          "notes": [
+            "Smooth hostile rotation on the main menu and in fights again",
+            "The class picker shows classes in pages of two rows: turn the page with the arrows, Q / E or the arrow keys",
+            "Change your hull and colour from the multiplayer lobby (ICON KIT)",
+            "Previews are optional: Spectra Launcher keeps 1.4 as the main version, and you can switch to the previews in Game settings"
+          ]
+        },
+        {
+          "version": "1.4.1 preview 4",
           "date": "2026-12-04",
           "notes": [
             "Smoother: hostiles and shots move at their exact positions again (no more one-pixel steps), turn in finer steps, and the image cache never rebuilds everything at once",
             "Even frame pacing: limits above your display's rate no longer draw extra frames you can't see (that made motion bunch up and stall); the screen draws in step with your display and the game runs at your chosen rate",
-            "FPS test in Settings: plays a short busy fight, measures how high your FPS holds, and sets the limit for you",
-            "The last update is now called 1.4.1 patch 2"
+            "FPS test in Settings: plays a short busy fight, measures how high your FPS holds, and sets the limit for you"
           ]
         },
         {
-          "version": "1.4.1 patch 2",
+          "version": "1.4.1 preview 3",
           "date": "2026-12-04",
           "notes": [
             "Faster crowded fights: hostiles, hostile shots and Herald auras are drawn from cached images (300 Heralds went from 28 to 60 fps on a PC without a graphics card), with the same look",
@@ -719,7 +728,7 @@
           ]
         },
         {
-          "version": "1.4.1 patch 1",
+          "version": "1.4.1 preview 2",
           "date": "2026-12-04",
           "notes": [
             "Controller: flying up no longer opens the stats, you can keep flying with the stats open (VIEW opens, B closes), and the d-pad reaches REROLL and SAVE FOR LATER under the upgrade cards",
@@ -728,13 +737,12 @@
           ]
         },
         {
-          "version": "1.4.1",
+          "version": "1.4.1 preview 1",
           "date": "2026-12-04",
           "notes": [
             "Touch controls rebuilt: fly straight where you push, aim assist, a thumb cluster of action buttons with cooldown rings, BUILD and SWAP buttons, a STATS button, double-tap to dash and an aim guide",
             "Controller support: sticks to fly and aim, triggers and bumpers for every action, and the d-pad drives every menu, the shop, the lobby and the upgrade cards",
-            "New Touch and controller settings: direct steering, aim assist, left-handed, large buttons and vibration",
-            "Changelog fix: what was 1.1.1.2 is 1.1.1.1"
+            "New Touch and controller settings: direct steering, aim assist, left-handed, large buttons and vibration"
           ]
         },
         {
@@ -746,8 +754,7 @@
             "PvP class lock: you can only pick classes every player in the room has",
             "Rerolls in every mode: one free reroll per match, then up to three more per hand for 25, 50 and 100 prisms (R)",
             "Save upgrades for later: put a hand aside (Y) and pick it whenever you like",
-            "Multiplayer kill credit goes to whoever did the most damage, not the last hit",
-            "The changelog is renumbered (this is version 1.4)"
+            "Multiplayer kill credit goes to whoever did the most damage, not the last hit"
           ]
         },
         {
@@ -1059,8 +1066,8 @@
         }
       ],
       "android": {
-        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.1-patch-3.zip",
-        "sizeBytes": 1000094
+        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.zip",
+        "sizeBytes": 988200
       },
       "requirements": {
         "os": "Windows 10 or 11 (64-bit), or Android 7+ through Spectra for Android",
@@ -1071,7 +1078,17 @@
         "online": "Only for multiplayer"
       },
       "trailer": "https://izynith.github.io/Spectra/assets/games/prismfall-trailer.webm",
-      "trailerPoster": "https://izynith.github.io/Spectra/assets/games/prismfall-shot-2.webp"
+      "trailerPoster": "https://izynith.github.io/Spectra/assets/games/prismfall-shot-2.webp",
+      "beta": {
+        "version": "1.4.1 preview 5",
+        "build": 46,
+        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.1-preview-5.zip",
+        "android": {
+          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.1-preview-5.zip",
+          "sizeBytes": 1001630
+        },
+        "sizeBytes": 1268746
+      }
     },
     {
       "id": "lumen",
