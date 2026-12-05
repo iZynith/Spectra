@@ -699,6 +699,17 @@
       ],
       "patchNotes": [
         {
+          "version": "1.4.2 preview 3",
+          "date": "2026-12-05",
+          "notes": [
+            "View zoom (Settings, Display): zoom out to see more of the arena; the HUD stays the same size",
+            "Phones: the class picker shows one row a page on short screens, and the level-up cards are smaller",
+            "Engineer build menu: scrolling with a finger no longer picks a build and closes it",
+            "The mouse cursor hides while you play with a controller",
+            "Removed a purple sliver at the top of the screen"
+          ]
+        },
+        {
           "version": "1.4.2 preview 2",
           "date": "2026-12-05",
           "notes": [
@@ -1121,14 +1132,14 @@
       "trailer": "https://izynith.github.io/Spectra/assets/games/prismfall-trailer.webm",
       "trailerPoster": "https://izynith.github.io/Spectra/assets/games/prismfall-shot-2.webp",
       "beta": {
-        "version": "1.4.2 preview 2",
-        "build": 50,
-        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.2-preview-2.zip",
+        "version": "1.4.2 preview 3",
+        "build": 51,
+        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.2-preview-3.zip",
         "android": {
-          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.2-preview-2.zip",
-          "sizeBytes": 1030708
+          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.2-preview-3.zip",
+          "sizeBytes": 1031210
         },
-        "sizeBytes": 1299569
+        "sizeBytes": 1300309
       }
     },
     {
