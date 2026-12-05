@@ -699,6 +699,17 @@
       ],
       "patchNotes": [
         {
+          "version": "1.4.2 preview 2",
+          "date": "2026-12-05",
+          "notes": [
+            "The Engulfing (Unreleased, Chronicle Concepts): a slime whose skin is the arena - it closes in, and your shots push it back",
+            "Unreleased and dev test (unreleased / prismdev) now need the Admin or Owner rank on your Spectra account",
+            "Dev test and Unreleased start every class Ascended, with a Base / Evolved / Ascended switch on each class card",
+            "Class picker tier switch in normal play too (the tiers you own)",
+            "Multiplayer: everyone picks a class before the match, and it starts once everyone has picked"
+          ]
+        },
+        {
           "version": "1.4.2 preview 1",
           "date": "2026-12-04",
           "notes": [
@@ -1110,14 +1121,14 @@
       "trailer": "https://izynith.github.io/Spectra/assets/games/prismfall-trailer.webm",
       "trailerPoster": "https://izynith.github.io/Spectra/assets/games/prismfall-shot-2.webp",
       "beta": {
-        "version": "1.4.2 preview 1",
-        "build": 49,
-        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.2-preview-1.zip",
+        "version": "1.4.2 preview 2",
+        "build": 50,
+        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.2-preview-2.zip",
         "android": {
-          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.2-preview-1.zip",
-          "sizeBytes": 1024280
+          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.2-preview-2.zip",
+          "sizeBytes": 1030708
         },
-        "sizeBytes": 1292662
+        "sizeBytes": 1299569
       }
     },
     {
