@@ -1618,8 +1618,16 @@
     }
   ],
   "androidApp": {
-    "version": "0.3.3",
+    "version": "0.4.0",
+    "build": 16,
     "url": "https://github.com/iZynith/Spectra/releases/download/Android/SpectraAndroid.apk",
-    "sizeBytes": 4647016
+    "sizeBytes": 4649646,
+    "web": {
+      "version": "0.4.0",
+      "native": 16,
+      "url": "https://github.com/iZynith/Spectra/releases/download/Android/SpectraAndroid-web.zip",
+      "sha256": "c564cd88f3eb2e6c51c18d4c53177b633afd1499b9a6ff68156fd0493f21c322",
+      "sizeBytes": 726171
+    }
   }
 }
