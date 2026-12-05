@@ -699,6 +699,14 @@
       ],
       "patchNotes": [
         {
+          "version": "1.4.2 preview 4",
+          "date": "2026-12-05",
+          "notes": [
+            "Multiplayer class pick fixed: different versions can no longer join each other's rooms (they could leave the room waiting forever)",
+            "The class pick has a 30-second timer: anyone still choosing keeps the class they had in the room, and the match starts"
+          ]
+        },
+        {
           "version": "1.4.2 preview 3",
           "date": "2026-12-05",
           "notes": [
@@ -1132,14 +1140,14 @@
       "trailer": "https://izynith.github.io/Spectra/assets/games/prismfall-trailer.webm",
       "trailerPoster": "https://izynith.github.io/Spectra/assets/games/prismfall-shot-2.webp",
       "beta": {
-        "version": "1.4.2 preview 3",
-        "build": 51,
-        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.2-preview-3.zip",
+        "version": "1.4.2 preview 4",
+        "build": 52,
+        "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-1.4.2-preview-4.zip",
         "android": {
-          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.2-preview-3.zip",
-          "sizeBytes": 1031210
+          "download": "https://github.com/iZynith/Spectra/releases/download/a/Prismfall-android-1.4.2-preview-4.zip",
+          "sizeBytes": 1032316
         },
-        "sizeBytes": 1300309
+        "sizeBytes": 1301536
       }
     },
     {
