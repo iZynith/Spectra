@@ -441,7 +441,7 @@
     <section class="wrap page-head">
       ${label('05', 'Devlog')}
       <h1>What changed, and why</h1>
-      <p class="lead">Short posts from the studio, and the version notes for every game, the launcher and the IDE.</p>
+      <p class="lead">Short posts from the studio, and the version notes for every game and the launcher.</p>
     </section>
     <section class="wrap"><div id="devlog"><p class="muted">Loading…</p></div></section>`;
   function renderDevlog() {
@@ -463,10 +463,10 @@
   const REPORT_STATUS = { new: 'Received', seen: 'Seen', 'in-progress': 'Being worked on', fixed: 'Fixed', 'wont-fix': "Won't fix", duplicate: 'Already reported' };
   const reportTargets = () => [
     ...GAMES.map((g) => [g.id, g.title]),
-    ['launcher', 'Spectra Launcher'], ['android-app', 'Spectra for Android'], ['ide', 'Spectra IDE'], ['website', 'This website'], ['other', 'Something else'],
+    ['launcher', 'Spectra Launcher'], ['android-app', 'Spectra for Android'], ['website', 'This website'], ['other', 'Something else'],
   ];
   const targetName = (id) => (reportTargets().find(([k]) => k === id) || [id, id])[1];
-  const versionOf = (id) => (byId[id] && playable(byId[id]) ? byId[id].version || '' : id === 'launcher' ? CFG.launcherVersion || '' : id === 'android-app' ? (ANDROID && ANDROID.version) || '' : id === 'ide' ? CFG.ideVersion || '' : '');
+  const versionOf = (id) => (byId[id] && playable(byId[id]) ? byId[id].version || '' : id === 'launcher' ? CFG.launcherVersion || '' : id === 'android-app' ? (ANDROID && ANDROID.version) || '' : '');
   pages.report = (arg) => {
     if (arg === 'inbox') return `
     <section class="wrap page-head">
@@ -475,7 +475,7 @@
       <p class="lead">Every bug report and piece of feedback sent from the website and the launcher. Only Spectra admins can see this page. <a href="#/admin">Admin tools</a></p>
     </section>
     <section class="wrap"><div id="inbox"><p class="muted">Loading…</p></div></section>`;
-    const pick = byId[arg] || ['launcher', 'android-app', 'ide', 'website', 'other'].includes(arg) ? arg : '';
+    const pick = byId[arg] || ['launcher', 'android-app', 'website', 'other'].includes(arg) ? arg : '';
     return `
     <section class="wrap page-head">
       ${label('?', 'Report a problem')}
@@ -621,56 +621,6 @@
         ${r.body ? `<p>${esc(r.body)}</p>` : ''}<span class="fine">${time(r.playtime || 0)} played · ${fmtDate(r.updated_at)}</span></div>`).join('')}</div>${hint}`;
   }
 
-  // ---------- Spectra IDE ----------
-  const ideBtn = (cls = 'lg') => CFG.ideDownloadUrl
-    ? `<a class="btn solid ${cls}" href="${esc(CFG.ideDownloadUrl)}" download>${winIcon}<span>Download Spectra IDE</span></a>`
-    : `<span class="btn line ${cls} static">${dlIcon}<span>Coming soon</span></span>`;
-  function ideMock() {
-    const code = [['fn', ' main', '() {'], ['    let', ' light', ' = Prism::new();'], ['    for', ' ray', ' in light.split() {'], ['        println!', '("{ray}")', ';'], ['    }', '', ''], ['}', '', '']];
-    return `<div class="ide-mock" aria-hidden="true">
-      <div class="ide-bar"><b>Spectra IDE</b><span>File</span><span>Edit</span><span>View</span><span>Run</span><span>Plugins</span></div>
-      <div class="ide-body">
-        <div class="ide-act"><i>▤</i><i>⌕</i><i>⑂</i><i class="on">▶</i></div>
-        <div class="ide-side"><small>EXPLORER</small><span>▾ src</span><span class="on">· main.rs</span><span>· prism.rs</span><span>▸ assets</span><span>· Cargo.toml</span></div>
-        <div class="ide-main">
-          <div class="ide-tabs"><span class="on">main.rs ✕</span><span>prism.rs ✕</span></div>
-          <pre class="ide-code">${code.map((l, i) => `<span class="ln">${i + 1}</span><span class="k">${esc(l[0])}</span><span class="v">${esc(l[1])}</span>${esc(l[2])}`).join('\n')}</pre>
-          <div class="ide-term"><small>RUN · TERMINAL</small><span>$ cargo run</span><span class="ok">   red · orange · yellow · green · blue · indigo · violet</span></div>
-        </div>
-      </div>
-      <div class="ide-status"><span>⑂ main</span><span>UTF-8 · LF · Rust · Ln 3, Col 18</span></div>
-    </div>`;
-  }
-  const idePart = () => `
-    <section class="wrap page-head ide-head">
-      ${label('02', 'Games · Spectra IDE')}
-      <h1>The editor we make Spectra with</h1>
-      <p class="lead">A small, fast, native code editor for Windows, laid out like the big ones. Tabs, a split view, a terminal, a command palette, and plugins for the languages and mods you work on.</p>
-      <div class="row gap wrap-row">${ideBtn()}</div>
-      <p class="fine">Windows 10 / 11 · ${esc(CFG.ideSize || '')} · v${esc(CFG.ideVersion || '1.0.0')} · free · installs for your user only, no administrator rights</p>
-    </section>
-    <section class="wrap sec">${ideMock()}</section>
-    <section class="wrap sec">
-      ${label('A', 'What it does')}
-      <div class="ide-feats">${[
-        ['Syntax highlighting', 'Dozens of languages: Rust, Python, JavaScript, TypeScript, HTML, CSS, JSON, TOML, YAML, Markdown, C, C++, C#, Java, Kotlin, Go, Lua, SQL and more.'],
-        ['A real editor', 'Split editor, minimap, bracket matching, auto-indent, auto-close, multi-line indent, line moves and comments, font zoom, format document.'],
-        ['Find anything', 'Find and replace with highlighting, go to line, fuzzy go-to-file, and a command palette that runs any command, Gradle tasks included.'],
-        ['Run and terminal', 'Run your project and keep the output, open several terminal tabs, and jump from problems straight to the line.'],
-        ['Plugins', 'Python, Lua, web, Gradle and themes, plus Minecraft (Fabric) and Terraria modding with New Project templates. Install them from a plugin catalogue, permissions shown first.'],
-        ['Your setup', 'A first-run wizard for theme, title bar and editor defaults, editable shortcuts, and per-language settings. Open folders and files from Explorer.'],
-      ].map(([t, d], i) => `<div class="ide-feat" style="--c:${RAYS[i % RAYS.length]}"><h3>${t}</h3><p>${d}</p></div>`).join('')}</div>
-    </section>
-    <section class="wrap sec">
-      ${label('B', 'System requirements')}
-      <dl class="spec wide">
-        <div><dt>OS</dt><dd>Windows 10 or 11 (64-bit)</dd></div>
-        <div><dt>Size</dt><dd>${esc(CFG.ideSize || '—')}</dd></div>
-        <div><dt>Admin rights</dt><dd>Not needed (installs for your user)</dd></div>
-        <div><dt>Uninstall</dt><dd>Settings → Apps</dd></div>
-      </dl>
-      <p class="fine">The installer isn’t code-signed yet, so Windows SmartScreen may say “unknown publisher”. Choose More info → Run anyway.</p>
-    </section>`;
 
   pages.download = () => `
     <section class="wrap page-head">
@@ -989,19 +939,19 @@
     } catch (err) { pane.innerHTML = `<p class="muted">${esc(err.message)}</p>`; }
   }
 
-  // ---------- merged pages: Games (games, the launcher, the IDE) and Boards (leaderboards, Hall of Fame) ----------
+  // ---------- merged pages: Games (games and the launcher) and Boards (leaderboards, Hall of Fame) ----------
   const subnav = (base, cur, items) => `<nav class="wrap subnav" aria-label="${esc(base)}">${items.map(([k, l]) => `<a href="#/${base}${k ? '/' + k : ''}" class="${cur === k ? 'on' : ''}" ${cur === k ? 'aria-current="page"' : ''}>${l}</a>`).join('')}</nav>`;
   pages.games = (arg) => {
-    const tab = arg === 'launcher' || arg === 'ide' ? arg : '';
-    return subnav('games', tab, [['', 'Games'], ['launcher', 'Spectra Launcher'], ['ide', 'Spectra IDE']])
-      + (tab === 'launcher' ? launcherPart() : tab === 'ide' ? idePart() : gamesPart());
+    const tab = arg === 'launcher' ? arg : '';
+    return subnav('games', tab, [['', 'Games'], ['launcher', 'Spectra Launcher']])
+      + (tab === 'launcher' ? launcherPart() : gamesPart());
   };
   pages.boards = (arg) => {
     const tab = arg === 'hall' ? 'hall' : '';
     return subnav('boards', tab, [['', 'Leaderboards'], ['hall', 'Hall of Fame']]) + (tab === 'hall' ? hallPart() : boardsPart(arg));
   };
   // old addresses still work
-  const ALIASES = { launcher: ['games', 'launcher'], ide: ['games', 'ide'], hall: ['boards', 'hall'] };
+  const ALIASES = { launcher: ['games', 'launcher'], hall: ['boards', 'hall'] };
   function route() {
     const h = location.hash.replace(/^#\/?/, '');
     const [name, raw, rawExtra] = h.split('/');
@@ -1016,7 +966,7 @@
       window.SpectraAccountPages.render({ root: app.firstElementChild, section: name, arg, extra, games: byId, playable });
     } else app.innerHTML = `<div class="page page-${key}">${pages[key](arg)}</div>`;
     document.querySelectorAll('[data-nav]').forEach((a) => a.classList.toggle('on', a.dataset.nav === (key === 'game' ? 'games' : key)));
-    document.title = key === 'game' && byId[arg] ? `${byId[arg].title} · Spectra` : accountRoute ? 'Account · Spectra' : ({ workshop: 'Workshop · Spectra', admin: 'Admin · Spectra', boards: arg === 'hall' ? 'Hall of Fame · Spectra' : 'Leaderboards · Spectra', games: arg === 'launcher' ? 'Spectra Launcher' : arg === 'ide' ? 'Spectra IDE' : 'Games · Spectra', devlog: 'Devlog · Spectra', ide: 'Spectra IDE', report: arg === 'inbox' ? 'Reports inbox · Spectra' : 'Report a problem · Spectra' })[key] || 'Spectra · Light goes in. Games come out.';
+    document.title = key === 'game' && byId[arg] ? `${byId[arg].title} · Spectra` : accountRoute ? 'Account · Spectra' : ({ workshop: 'Workshop · Spectra', admin: 'Admin · Spectra', boards: arg === 'hall' ? 'Hall of Fame · Spectra' : 'Leaderboards · Spectra', games: arg === 'launcher' ? 'Spectra Launcher' : 'Games · Spectra', devlog: 'Devlog · Spectra', report: arg === 'inbox' ? 'Reports inbox · Spectra' : 'Report a problem · Spectra' })[key] || 'Spectra · Light goes in. Games come out.';
     document.body.classList.remove('menu-open');
     document.getElementById('menuBtn').setAttribute('aria-expanded', 'false');
     if (key === 'home') {

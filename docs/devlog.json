@@ -24,13 +24,6 @@
       "body": "Our next game is a storm salvage run in a sky archipelago: fly a scrap-built ship, bolt pirate wreckage onto your hull wherever it touches, harvest stormlight cores, and make it back to a dock before the strain tears you apart. It is not out yet. Press Notify me on its page to hear the day it releases."
     },
     {
-      "date": "2026-11-21",
-      "tag": "Spectra IDE",
-      "version": "1.0.0",
-      "title": "Spectra IDE 1.0",
-      "body": "The code editor we build Spectra with is now yours too: a small, fast native editor with tabs, a split view, a terminal, find and replace, a command palette and plugins for Python, Lua, web, Gradle, Minecraft and Terraria modding. Free for Windows."
-    },
-    {
       "date": "2026-11-15",
       "tag": "Launcher",
       "version": "0.6.4",
